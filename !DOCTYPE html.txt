@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Web 1C</title>
+</head>
+
+        <body>
+
+                <h6>Name: Vince Kyle N. Lallen</h6>
+                <h6>Age: 19</h6>
+                <h6>Address: Basak kagudoy LLC</h6>
+                <h6>Gender: Male</h6>
+                <h6>Description of yourself: 
+                <p>
+                Subject Code: Web </br>
+                Name of Subject: Web Development </br>
+                Time: 7:00 - 8:00am </br>
+                Name of Instructor: Bernie Empaces </br>
+                </p>
+        </body>
+</html>
+                
